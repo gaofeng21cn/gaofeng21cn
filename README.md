@@ -44,18 +44,21 @@
       <a href="https://github.com/gaofeng21cn/opl-flow"><img src="assets/fontawesome/diagram-project.svg" alt="" width="24" height="24" /></a><br/>
       <strong>OPL Flow</strong><br/>
       <a href="https://github.com/gaofeng21cn/opl-flow"><code>OPL Flow</code></a><br/>
-      The Codex experience baseline and durable work-coordination layer, from one Codex to an Agent-native AI Fleet.
+      The Codex baseline and task-coordination package for continuous, recoverable Agent work.
     </td>
   </tr>
 </table>
 
-## From One Codex to an AI Fleet
+## From Goals to Continuous Agent Work
 
 <p align="center">
   <a href="https://github.com/gaofeng21cn/opl-flow">
-    <img src="assets/branding/opl-flow-ai-fleet-v3.webp" alt="An Agent objective flows from the OPL Ledger through OPL Flow and OPL Fleet's Agent-native control plane to heterogeneous execution nodes, with Linear, GitHub, and local Codex as optional owner-facing surfaces" width="100%" />
+    <img src="assets/branding/opl-flow-coordination.webp" alt="OPL Flow routes goals and events through Router and Worker to outcomes, with Ledger preserving ongoing work and Fleet providing execution support when needed" width="100%" />
   </a>
 </p>
+
+Read the [OPL Flow whitepaper](https://github.com/gaofeng21cn/opl-flow/blob/main/docs/whitepapers/opl-flow-whitepaper.md)
+for the coordination model and its place in One Person Lab.
 
 ## Featured Projects
 
