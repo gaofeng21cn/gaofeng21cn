@@ -107,7 +107,7 @@ for the coordination model and its place in One Person Lab.
 - **Presentation Foundry** · [RedCube AI](https://github.com/gaofeng21cn/redcube-ai) creates visual deliverables for presentations and social media.
 - **Book Foundry** · [OPL Book Forge](https://github.com/gaofeng21cn/opl-bookforge) develops storylines, chapters, figures, tables, and owner-gated export packages.
 - **Health Platform** · [OPL Health Platform](https://github.com/gaofeng21cn/opl-health-platform) brings medical meta-agent capabilities to hospital environments.
-- **Med Cast** · [OPL Med Cast](https://github.com/gaofeng21cn/opl-medcast) turns medical evidence into reviewable science-communication video packages.
+- **Med Cast** · [OPL Med Cast](https://github.com/gaofeng21cn/med-autocast) turns medical evidence into reviewable science-communication video packages.
 
 <p align="center">
   <sub>Infrastructure: <a href="https://github.com/gaofeng21cn/one-person-lab-cloud">OPL Cloud</a> for gateway, workspace, console, and evidence services</sub>
