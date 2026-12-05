@@ -82,7 +82,7 @@ for the coordination model and its place in One Person Lab.
       <a href="https://github.com/gaofeng21cn/opl-netfleet"><img src="assets/fontawesome/globe.svg" alt="" width="24" height="24" /></a><br/>
       <strong>OPL NetFleet · Network Management</strong><br/>
       <a href="https://github.com/gaofeng21cn/opl-netfleet"><code>OPL NetFleet</code></a><br/>
-      A modular OpenWrt proxy and network platform: manage Mihomo, select routes across providers, and recover from failures in one interface.
+      Unified proxy and network control plane across OpenWrt, macOS, and multi-site Cloud: universal service cards, Direct CDN acceleration, and fail-open recovery.
     </td>
   </tr>
 </table>
