@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-flow"><strong>OPL Flow</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><strong>OPL Fleet</strong></a>
+  <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><strong>OPL Fleet</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/med-autoscience"><strong>Med Auto Science</strong></a>
   &nbsp;·&nbsp;
@@ -65,12 +65,12 @@ for the coordination model and its place in One Person Lab.
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><img src="assets/fontawesome/diagram-project.svg" alt="" width="24" height="24" /></a><br/>
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><img src="assets/fontawesome/diagram-project.svg" alt="" width="24" height="24" /></a><br/>
       <strong>OPL Fleet · Multi-machine Operations</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-fleet-agent"><code>Fleet Agent</code></a>
-      ·
-      <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
-      Run and observe OPL across multiple machines from one place: Flow coordinates work, Agent reports node activity, and Cockpit exposes live fleet state.
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a>
+      · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a>
+      · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
+      Unified local pulse and fuel, phone-based host remote control, model gateway, and multi-machine compute.
     </td>
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/med-autoscience"><img src="assets/fontawesome/dna.svg" alt="" width="24" height="24" /></a><br/>
@@ -103,11 +103,12 @@ for the coordination model and its place in One Person Lab.
 ## Foundry Ecosystem
 
 - **Agent Foundry** · [OPL Meta Agent](https://github.com/gaofeng21cn/opl-meta-agent) builds, tests, and improves OPL-compatible agents.
+- **Clinical Practice** · [Med Auto Practice](https://github.com/gaofeng21cn/med-autopractice) supports clinical practice workflows, alongside [KVM Bridge](https://github.com/gaofeng21cn/kvm-bridge) for remote host access.
 - **Grant Foundry** · [Med Auto Grant](https://github.com/gaofeng21cn/med-autogrant) supports proposal direction, drafting, review, and package export.
 - **Presentation Foundry** · [RedCube AI](https://github.com/gaofeng21cn/redcube-ai) creates visual deliverables for presentations and social media.
 - **Book Foundry** · [OPL Book Forge](https://github.com/gaofeng21cn/opl-bookforge) develops storylines, chapters, figures, tables, and owner-gated export packages.
 - **Health Platform** · [OPL Health Platform](https://github.com/gaofeng21cn/opl-health-platform) brings medical meta-agent capabilities to hospital environments.
-- **Med Cast** · [OPL Med Cast](https://github.com/gaofeng21cn/med-autocast) turns medical evidence into reviewable science-communication video packages.
+- **Med Cast** · [Med Auto Cast](https://github.com/gaofeng21cn/med-autocast) turns medical evidence into reviewable science-communication video packages.
 
 <p align="center">
   <sub>Infrastructure: <a href="https://github.com/gaofeng21cn/one-person-lab-cloud">OPL Cloud</a> for gateway, workspace, console, and evidence services</sub>
