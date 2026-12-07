@@ -2,22 +2,35 @@
 
 <p align="center"><strong>Professor of Medical AI · Builder of One Person Lab</strong></p>
 <p align="center">
-  <a href="https://tokscale.ai/u/gaofeng21cn">
-    <img src="https://tokscale.ai/api/embed/gaofeng21cn/svg?theme=light&compact=1" alt="Tokscale Stats" width="640" />
-  </a>
+  <sub>Principal Investigator, <a href="https://fenggaolab.org">FengGao Lab</a> @ The Sixth Affiliated Hospital, Sun Yat-sen University &nbsp;·&nbsp; Closed-Loop Medical Intelligence</sub>
 </p>
-<p align="center">Building clinically grounded AI and the coordination infrastructure that turns research and professional knowledge work into recoverable, human-auditable systems across tasks, repositories, and machines.</p>
 
 <p align="center">
-  <a href="https://github.com/gaofeng21cn/one-person-lab"><strong>One Person Lab</strong></a>
-  &nbsp;·&nbsp;
+  <a href="https://tokscale.ai/u/gaofeng21cn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/gaofeng21cn/svg?theme=dark&compact=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://tokscale.ai/api/embed/gaofeng21cn/svg?theme=light&compact=1" />
+      <img src="https://tokscale.ai/api/embed/gaofeng21cn/svg?theme=light&compact=1" alt="Tokscale Stats" width="640" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">Advancing closed-loop medical intelligence—understanding patients, understanding disease, and taking action—while building the coordination infrastructure that turns complex research, clinical, and professional knowledge work into recoverable, human-auditable deliverables across tasks, repositories, and machines.</p>
+
+<p align="center">
   <a href="https://github.com/gaofeng21cn/one-person-lab-app"><strong>OPL App</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/one-person-lab"><strong>One Person Lab</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-flow"><strong>OPL Flow</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><strong>OPL Fleet</strong></a>
+  <a href="https://github.com/gaofeng21cn/one-person-lab-cloud"><strong>OPL Cloud</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/med-autoscience"><strong>Med Auto Science</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/med-autopractice"><strong>Med Auto Practice</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><strong>OPL Fleet</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-netfleet"><strong>OPL NetFleet</strong></a>
 </p>
@@ -26,25 +39,57 @@
 
 ## Core Platform
 
-<table>
+<table width="100%">
   <tr>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/one-person-lab"><img src="assets/fontawesome/compass.svg" alt="" width="24" height="24" /></a><br/>
-      <strong>OPL Framework</strong><br/>
-      <a href="https://github.com/gaofeng21cn/one-person-lab"><code>One Person Lab</code></a><br/>
-      Runtime, activation, contracts, recovery, and projection across OPL packages.
-    </td>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/one-person-lab-app"><img src="assets/fontawesome/desktop.svg" alt="" width="24" height="24" /></a><br/>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/one-person-lab-app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-app-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab-app.png" />
+          <img src="assets/icons/one-person-lab-app.png" alt="One Person Lab App" width="48" height="48" />
+        </picture>
+      </a><br/>
       <strong>One Person Lab App</strong><br/>
-      <a href="https://github.com/gaofeng21cn/one-person-lab-app"><code>One Person Lab App</code></a><br/>
-      The primary user entry point for desktop and browser work.
+      <a href="https://github.com/gaofeng21cn/one-person-lab-app"><code>one-person-lab-app</code></a><br/>
+      Local-first AI workbench across macOS, Windows, Linux, and Docker WebUI, integrating native Codex and Antigravity execution, dynamic Software Center packages, and OPL Fleet Bridge.
     </td>
-    <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/opl-flow"><img src="assets/fontawesome/diagram-project.svg" alt="" width="24" height="24" /></a><br/>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/one-person-lab">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab.png" />
+          <img src="assets/icons/one-person-lab.png" alt="OPL Framework" width="48" height="48" />
+        </picture>
+      </a><br/>
+      <strong>OPL Framework</strong><br/>
+      <a href="https://github.com/gaofeng21cn/one-person-lab"><code>one-person-lab</code></a><br/>
+      Runtime daemon, contracts, Package discovery, stage-led Runway progression, evidence receipts, and application projections across the OPL ecosystem.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/opl-flow">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-flow-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-flow.png" />
+          <img src="assets/icons/opl-flow.png" alt="OPL Flow" width="48" height="48" />
+        </picture>
+      </a><br/>
       <strong>OPL Flow</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-flow"><code>OPL Flow</code></a><br/>
-      The Codex baseline and task-coordination package for continuous, recoverable Agent work.
+      <a href="https://github.com/gaofeng21cn/opl-flow"><code>opl-flow</code></a><br/>
+      Cross-carrier personal control plane coordinating Codex and Antigravity around one durable objective ledger, collision-safe worktrees, and an in-repo Fleet runner pool.
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/one-person-lab-cloud">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-cloud-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-cloud.png" />
+          <img src="assets/icons/opl-cloud.png" alt="OPL Cloud" width="48" height="48" />
+        </picture>
+      </a><br/>
+      <strong>OPL Cloud</strong><br/>
+      <a href="https://github.com/gaofeng21cn/one-person-lab-cloud"><code>one-person-lab-cloud</code></a><br/>
+      Unified OIDC single sign-on, online continuation workspaces, model gateway governance, shared review checkpoints, and hosted collaboration services.
     </td>
   </tr>
 </table>
@@ -53,36 +98,151 @@
 
 <p align="center">
   <a href="https://github.com/gaofeng21cn/opl-flow">
-    <img src="assets/branding/opl-flow-coordination.webp" alt="OPL Flow routes goals and events through Router and Worker to outcomes, with Ledger preserving ongoing work and Fleet providing execution support when needed" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-flow-coordination-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-flow-coordination.webp" />
+      <img src="assets/branding/opl-flow-coordination.webp" alt="OPL Flow routes goals and events through Router and Worker across Codex and Antigravity to verified outcomes, with Ledger preserving ongoing work and OPL Fleet providing execution support when needed" width="100%" />
+    </picture>
   </a>
 </p>
 
-Read the [OPL Flow whitepaper](https://github.com/gaofeng21cn/opl-flow/blob/main/docs/whitepapers/opl-flow-whitepaper.md)
-for the coordination model and its place in One Person Lab.
+<p align="center">
+  Read the <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/opl-flow-whitepaper.html">OPL Flow whitepaper</a>
+  and the <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/">One Person Lab whitepaper series</a>
+  for the stage-led coordination model.
+</p>
 
-## Featured Projects
+## Medical AI &amp; Knowledge Foundries
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><img src="assets/fontawesome/diagram-project.svg" alt="" width="24" height="24" /></a><br/>
-      <strong>OPL Fleet · Multi-machine Operations</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a>
-      · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a>
-      · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
-      Unified local pulse and fuel, phone-based host remote control, model gateway, and multi-machine compute.
+      <a href="https://github.com/gaofeng21cn/med-autoscience">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autoscience-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autoscience.png" />
+          <img src="assets/icons/med-autoscience.png" alt="Med Auto Science" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>Med Auto Science</strong><br/>
+      <a href="https://github.com/gaofeng21cn/med-autoscience"><code>Research Foundry</code></a><br/>
+      Clinically grounded research from study questions, cohort analysis, and publication figures to traceable manuscript packages.
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/med-autoscience"><img src="assets/fontawesome/dna.svg" alt="" width="24" height="24" /></a><br/>
-      <strong>Med Auto Science · Research Foundry</strong><br/>
-      <a href="https://github.com/gaofeng21cn/med-autoscience"><code>Med Auto Science</code></a><br/>
-      Clinically grounded research from study questions and evidence to manuscript-ready work.
+      <a href="https://github.com/gaofeng21cn/med-autopractice">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autopractice-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autopractice.png" />
+          <img src="assets/icons/med-autopractice.png" alt="Med Auto Practice" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>Med Auto Practice</strong><br/>
+      <a href="https://github.com/gaofeng21cn/med-autopractice"><code>Clinical Workflow</code></a><br/>
+      Open-source clinical workflow agent for ward notes, order proposals, physician review, local-OCR safety, and independent system readback.
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/opl-netfleet"><img src="assets/fontawesome/globe.svg" alt="" width="24" height="24" /></a><br/>
-      <strong>OPL NetFleet · Network Management</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-netfleet"><code>OPL NetFleet</code></a><br/>
-      Unified proxy and network control plane across OpenWrt, macOS, and multi-site Cloud: universal service cards, Direct CDN acceleration, and fail-open recovery.
+      <a href="https://github.com/gaofeng21cn/med-autogrant">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autogrant-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autogrant.png" />
+          <img src="assets/icons/med-autogrant.png" alt="Med Auto Grant" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>Med Auto Grant</strong><br/>
+      <a href="https://github.com/gaofeng21cn/med-autogrant"><code>Grant Foundry</code></a><br/>
+      Scientific direction setting, specific aims, multi-angle meta-review, iterative revision, and submission-ready proposal dossiers.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/med-autocast">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autocast-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autocast.png" />
+          <img src="assets/icons/med-autocast.png" alt="Med Auto Cast" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>Med Auto Cast</strong><br/>
+      <a href="https://github.com/gaofeng21cn/med-autocast"><code>Science Video Foundry</code></a><br/>
+      Six-stage pipeline turning verified medical evidence into narrated, visual-QA-checked science communication video packages.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/redcube-ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/redcube-ai-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/redcube-ai.png" />
+          <img src="assets/icons/redcube-ai.png" alt="RedCube AI" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>RedCube AI</strong><br/>
+      <a href="https://github.com/gaofeng21cn/redcube-ai"><code>Presentation Foundry</code></a><br/>
+      Structured storylines, visual direction, editable slide decks, defense talks, and social media visual deliverables.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/opl-bookforge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-bookforge-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-bookforge.png" />
+          <img src="assets/icons/opl-bookforge.png" alt="OPL Book Forge" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>OPL Book Forge</strong><br/>
+      <a href="https://github.com/gaofeng21cn/opl-bookforge"><code>Book Foundry</code></a><br/>
+      Long-form storylines, chapter architecture, voice-locked prose, figures and tables, and owner-gated DOCX/PDF proof packages.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>Ecosystem Extensions &amp; Suites:
+  <a href="https://github.com/gaofeng21cn/opl-meta-agent"><strong>OPL Meta Agent</strong></a> (Agent Foundry)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-health-platform"><strong>OPL Health Platform</strong></a> (Hospital Meta-Agent Suite)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/mas-scholar-skills"><strong>MAS Scholar Skills</strong></a> (8 Specialist Research Modules)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/rednote-steward"><strong>RedNote Steward</strong></a> (Local Publishing Queue)</sub>
+</p>
+
+## Multi-Machine Fleet &amp; Edge Infrastructure
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-fleet-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-fleet.png" />
+          <img src="assets/icons/opl-fleet.png" alt="OPL Fleet · Multi-Machine Ops" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>OPL Fleet · Multi-Machine Ops</strong><br/>
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
+      Unified local pulse and 3-pool fuel, E2EE phone remote control, model gateway routing, ambient cockpit, and cross-machine compute.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/opl-netfleet">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-netfleet-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-netfleet.png" />
+          <img src="assets/icons/opl-netfleet.png" alt="OPL NetFleet · Network Control" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>OPL NetFleet · Network Control</strong><br/>
+      <a href="https://github.com/gaofeng21cn/opl-netfleet"><code>opl-netfleet</code></a><br/>
+      Unified proxy and Direct CDN control plane across OpenWrt, macOS, and multi-site Cloud with universal service cards and fail-open recovery.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/kvm-bridge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/kvm-bridge-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/kvm-bridge.png" />
+          <img src="assets/icons/kvm-bridge.png" alt="KVM Bridge · Co-Pilot Base" width="46" height="46" />
+        </picture>
+      </a><br/>
+      <strong>KVM Bridge · Co-Pilot Base</strong><br/>
+      <a href="https://github.com/gaofeng21cn/kvm-bridge"><code>kvm-bridge</code></a><br/>
+      Zero-target-intrusion bridge connecting AI Agents and human operators across GLKVM, PiKVM, JetKVM, NanoKVM, TinyPilot, and VNC virtual machines.
     </td>
   </tr>
 </table>
@@ -90,7 +250,7 @@ for the coordination model and its place in One Person Lab.
 ## Start Here
 
 <p align="center"><strong>Most users should start with One Person Lab App.</strong></p>
-<p align="center">It packages the OPL workbench, runtime, professional agents, and companion tools behind one product entry point. No separate Codex setup is required before getting started.</p>
+<p align="center">It packages the OPL workbench, runtime, Software Center, professional Foundry Agents, and Fleet Bridge companion behind one product entry point—no separate CLI setup required.</p>
 
 <p align="center">
   <a href="https://github.com/gaofeng21cn/one-person-lab-app/releases/latest"><strong>Download OPL App</strong></a>
@@ -98,26 +258,16 @@ for the coordination model and its place in One Person Lab.
   <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.md">Installation Guide</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.zh-CN.md">中文安装指南</a>
-</p>
-
-## Foundry Ecosystem
-
-- **Agent Foundry** · [OPL Meta Agent](https://github.com/gaofeng21cn/opl-meta-agent) builds, tests, and improves OPL-compatible agents.
-- **Clinical Practice** · [Med Auto Practice](https://github.com/gaofeng21cn/med-autopractice) supports clinical practice workflows, alongside [KVM Bridge](https://github.com/gaofeng21cn/kvm-bridge) for remote host access.
-- **Grant Foundry** · [Med Auto Grant](https://github.com/gaofeng21cn/med-autogrant) supports proposal direction, drafting, review, and package export.
-- **Presentation Foundry** · [RedCube AI](https://github.com/gaofeng21cn/redcube-ai) creates visual deliverables for presentations and social media.
-- **Book Foundry** · [OPL Book Forge](https://github.com/gaofeng21cn/opl-bookforge) develops storylines, chapters, figures, tables, and owner-gated export packages.
-- **Health Platform** · [OPL Health Platform](https://github.com/gaofeng21cn/opl-health-platform) brings medical meta-agent capabilities to hospital environments.
-- **Med Cast** · [Med Auto Cast](https://github.com/gaofeng21cn/med-autocast) turns medical evidence into reviewable science-communication video packages.
-
-<p align="center">
-  <sub>Infrastructure: <a href="https://github.com/gaofeng21cn/one-person-lab-cloud">OPL Cloud</a> for gateway, workspace, console, and evidence services</sub>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-catalog">Software Catalog</a>
 </p>
 
 ## Links
 
 <p align="center">
   Academic site: <a href="https://fenggaolab.org"><img src="assets/fontawesome/globe.svg" alt="" width="14" height="14" /> fenggaolab.org</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  Whitepapers: <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/"><img src="assets/fontawesome/book-open.svg" alt="" width="14" height="14" /> OPL Whitepapers</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   GitHub: <a href="https://github.com/gaofeng21cn"><img src="assets/fontawesome/github.svg" alt="" width="14" height="14" /> gaofeng21cn</a>
 </p>
