@@ -44,9 +44,9 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/one-person-lab-app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-app-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab-app.png" />
-          <img src="assets/icons/one-person-lab-app.png" alt="One Person Lab App" width="48" height="48" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-app-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab-app.webp" />
+          <img src="assets/icons/one-person-lab-app.webp" alt="One Person Lab App" width="48" height="48" decoding="async" />
         </picture>
       </a><br/>
       <strong>One Person Lab App</strong><br/>
@@ -56,9 +56,9 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/one-person-lab">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab.png" />
-          <img src="assets/icons/one-person-lab.png" alt="OPL Framework" width="48" height="48" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/one-person-lab-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/one-person-lab.webp" />
+          <img src="assets/icons/one-person-lab.webp" alt="OPL Framework" width="48" height="48" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL Framework</strong><br/>
@@ -70,9 +70,9 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-flow">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-flow-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-flow.png" />
-          <img src="assets/icons/opl-flow.png" alt="OPL Flow" width="48" height="48" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-flow-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-flow.webp" />
+          <img src="assets/icons/opl-flow.webp" alt="OPL Flow" width="48" height="48" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL Flow</strong><br/>
@@ -82,9 +82,9 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/one-person-lab-cloud">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-cloud-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-cloud.png" />
-          <img src="assets/icons/opl-cloud.png" alt="OPL Cloud" width="48" height="48" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-cloud-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-cloud.webp" />
+          <img src="assets/icons/opl-cloud.webp" alt="OPL Cloud" width="48" height="48" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL Cloud</strong><br/>
@@ -101,7 +101,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-flow-coordination-dark.webp" />
       <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-flow-coordination.webp" />
-      <img src="assets/branding/opl-flow-coordination.webp" alt="OPL Flow routes goals and events through Router and Worker across Codex and Antigravity to verified outcomes, with Ledger preserving ongoing work and OPL Fleet providing execution support when needed" width="100%" />
+      <img src="assets/branding/opl-flow-coordination.webp" alt="OPL Flow routes goals and events through Router and Worker across Codex and Antigravity to verified outcomes, with Ledger preserving ongoing work and OPL Fleet providing execution support when needed" width="100%" decoding="async" loading="lazy" />
     </picture>
   </a>
 </p>
@@ -119,9 +119,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/med-autoscience">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autoscience-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autoscience.png" />
-          <img src="assets/icons/med-autoscience.png" alt="Med Auto Science" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autoscience-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autoscience.webp" />
+          <img src="assets/icons/med-autoscience.webp" alt="Med Auto Science" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>Med Auto Science</strong><br/>
@@ -131,9 +131,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/med-autopractice">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autopractice-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autopractice.png" />
-          <img src="assets/icons/med-autopractice.png" alt="Med Auto Practice" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autopractice-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autopractice.webp" />
+          <img src="assets/icons/med-autopractice.webp" alt="Med Auto Practice" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>Med Auto Practice</strong><br/>
@@ -143,9 +143,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/med-autogrant">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autogrant-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autogrant.png" />
-          <img src="assets/icons/med-autogrant.png" alt="Med Auto Grant" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autogrant-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autogrant.webp" />
+          <img src="assets/icons/med-autogrant.webp" alt="Med Auto Grant" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>Med Auto Grant</strong><br/>
@@ -157,9 +157,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/med-autocast">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autocast-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autocast.png" />
-          <img src="assets/icons/med-autocast.png" alt="Med Auto Cast" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/med-autocast-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/med-autocast.webp" />
+          <img src="assets/icons/med-autocast.webp" alt="Med Auto Cast" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>Med Auto Cast</strong><br/>
@@ -169,9 +169,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/redcube-ai">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/redcube-ai-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/redcube-ai.png" />
-          <img src="assets/icons/redcube-ai.png" alt="RedCube AI" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/redcube-ai-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/redcube-ai.webp" />
+          <img src="assets/icons/redcube-ai.webp" alt="RedCube AI" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>RedCube AI</strong><br/>
@@ -181,9 +181,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-bookforge">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-bookforge-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-bookforge.png" />
-          <img src="assets/icons/opl-bookforge.png" alt="OPL Book Forge" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-bookforge-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-bookforge.webp" />
+          <img src="assets/icons/opl-bookforge.webp" alt="OPL Book Forge" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL Book Forge</strong><br/>
@@ -211,9 +211,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-fleet-bridge">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-fleet-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-fleet.png" />
-          <img src="assets/icons/opl-fleet.png" alt="OPL Fleet · Multi-Machine Ops" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-fleet-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-fleet.webp" />
+          <img src="assets/icons/opl-fleet.webp" alt="OPL Fleet · Multi-Machine Ops" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL Fleet · Multi-Machine Ops</strong><br/>
@@ -223,9 +223,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-netfleet">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-netfleet-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-netfleet.png" />
-          <img src="assets/icons/opl-netfleet.png" alt="OPL NetFleet · Network Control" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-netfleet-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-netfleet.webp" />
+          <img src="assets/icons/opl-netfleet.webp" alt="OPL NetFleet · Network Control" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>OPL NetFleet · Network Control</strong><br/>
@@ -235,9 +235,9 @@
     <td width="33%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/kvm-bridge">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/kvm-bridge-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/kvm-bridge.png" />
-          <img src="assets/icons/kvm-bridge.png" alt="KVM Bridge · Co-Pilot Base" width="46" height="46" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/kvm-bridge-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/kvm-bridge.webp" />
+          <img src="assets/icons/kvm-bridge.webp" alt="KVM Bridge · Co-Pilot Base" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
       <strong>KVM Bridge · Co-Pilot Base</strong><br/>
