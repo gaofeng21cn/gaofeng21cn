@@ -167,15 +167,15 @@
       Six-stage pipeline turning verified medical evidence into narrated, visual-QA-checked science communication video packages.
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="https://github.com/gaofeng21cn/redcube-ai">
+      <a href="https://github.com/gaofeng21cn/opl-slideforge">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/redcube-ai-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/icons/redcube-ai.webp" />
-          <img src="assets/icons/redcube-ai.webp" alt="RedCube AI" width="46" height="46" decoding="async" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-slideforge-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-slideforge.webp" />
+          <img src="assets/icons/opl-slideforge.webp" alt="OPL SlideForge" width="46" height="46" decoding="async" />
         </picture>
       </a><br/>
-      <strong>RedCube AI</strong><br/>
-      <a href="https://github.com/gaofeng21cn/redcube-ai"><code>Presentation Foundry</code></a><br/>
+      <strong>OPL SlideForge</strong><br/>
+      <a href="https://github.com/gaofeng21cn/opl-slideforge"><code>Presentation Foundry</code></a><br/>
       Structured storylines, visual direction, editable slide decks, defense talks, and social media visual deliverables.
     </td>
     <td width="33%" valign="top" align="center">
@@ -199,7 +199,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-health-platform"><strong>OPL Health Platform</strong></a> (Hospital Meta-Agent Suite)
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/mas-scholar-skills"><strong>MAS Scholar Skills</strong></a> (8 Specialist Research Modules)
+  <a href="https://github.com/gaofeng21cn/med-scholar-skills"><strong>Med Scholar Skills</strong></a> (8 Specialist Research Modules)
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/rednote-steward"><strong>RedNote Steward</strong></a> (Local Publishing Queue)</sub>
 </p>
@@ -217,7 +217,7 @@
         </picture>
       </a><br/>
       <strong>OPL Fleet · Multi-Machine Ops</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link-ios"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
       Unified local pulse and 3-pool fuel, E2EE phone remote control, model gateway routing, ambient cockpit, and cross-machine compute.
     </td>
     <td width="33%" valign="top" align="center">
