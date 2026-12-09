@@ -217,7 +217,7 @@
         </picture>
       </a><br/>
       <strong>OPL Fleet · Multi-Machine Ops</strong><br/>
-      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link-ios"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
+      <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
       Unified local pulse and 3-pool fuel, E2EE phone remote control, model gateway routing, ambient cockpit, and cross-machine compute.
     </td>
     <td width="33%" valign="top" align="center">
