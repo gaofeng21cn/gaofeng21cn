@@ -33,6 +33,8 @@
   <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><strong>OPL Fleet</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-netfleet"><strong>OPL NetFleet</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-status"><strong>OPL Status</strong></a>
 </p>
 
 <br/>
@@ -208,7 +210,7 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top" align="center">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-fleet-bridge">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-fleet-dark.webp" />
@@ -218,9 +220,9 @@
       </a><br/>
       <strong>OPL Fleet · Multi-Machine Ops</strong><br/>
       <a href="https://github.com/gaofeng21cn/opl-fleet-bridge"><code>Fleet Bridge</code></a> · <a href="https://github.com/gaofeng21cn/opl-link"><code>OPL Link</code></a> · <a href="https://github.com/gaofeng21cn/opl-fleet-cockpit"><code>Fleet Cockpit</code></a><br/>
-      Unified local pulse and 3-pool fuel, E2EE phone remote control, model gateway routing, ambient cockpit, and cross-machine compute.
+      Unified local pulse and 3-pool fuel, E2EE phone and Web companion, model gateway routing, ambient cockpit, and cross-machine compute.
     </td>
-    <td width="33%" valign="top" align="center">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/opl-netfleet">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-netfleet-dark.webp" />
@@ -232,7 +234,9 @@
       <a href="https://github.com/gaofeng21cn/opl-netfleet"><code>opl-netfleet</code></a><br/>
       Unified proxy and Direct CDN control plane across OpenWrt, macOS, and multi-site Cloud with universal service cards and fail-open recovery.
     </td>
-    <td width="33%" valign="top" align="center">
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/gaofeng21cn/kvm-bridge">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/icons/kvm-bridge-dark.webp" />
@@ -243,6 +247,18 @@
       <strong>KVM Bridge · Co-Pilot Base</strong><br/>
       <a href="https://github.com/gaofeng21cn/kvm-bridge"><code>kvm-bridge</code></a><br/>
       Zero-target-intrusion bridge connecting AI Agents and human operators across GLKVM, PiKVM, JetKVM, NanoKVM, TinyPilot, and VNC virtual machines.
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/gaofeng21cn/opl-status">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-status-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-status.webp" />
+          <img src="assets/icons/opl-status.webp" alt="OPL Status · Availability &amp; FinOps" width="46" height="46" decoding="async" />
+        </picture>
+      </a><br/>
+      <strong>OPL Status · Availability &amp; FinOps</strong><br/>
+      <a href="https://github.com/gaofeng21cn/opl-status"><code>opl-status</code></a><br/>
+      Three-axis decoupled status, multi-cloud FinOps billing, and HPKE end-to-end encrypted alerting across Cloudflare Workers + D1 and Cloud Run failover.
     </td>
   </tr>
 </table>
