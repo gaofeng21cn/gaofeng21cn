@@ -16,7 +16,7 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/"><img src="assets/fontawesome/book-open.svg" alt="" width="14" height="14" /> <strong>OPL Whitepapers</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-catalog"><img src="assets/fontawesome/diagram-project.svg" alt="" width="14" height="14" /> <strong>Software Catalog</strong> (21 Packages)</a>
+  <a href="https://github.com/gaofeng21cn/opl-catalog"><img src="assets/fontawesome/diagram-project.svg" alt="" width="14" height="14" /> <strong>Software Catalog</strong></a>
 </p>
 
 <p align="center">
@@ -193,13 +193,11 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-health-platform"><strong>OPL Health Platform</strong></a> (Hospital Meta-Agent Suite)
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/med-scholar-skills"><strong>Med Scholar Skills</strong></a> (36 Core &amp; Clinical Specialty Skills)
+  <a href="https://github.com/gaofeng21cn/med-scholar-skills"><strong>Med Scholar Skills</strong></a> (Core &amp; Clinical Specialty Skills)
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/med-autocast-assets"><strong>Med Auto Cast Assets</strong></a> (17-Category Medical Cutout Library)
+  <a href="https://github.com/gaofeng21cn/med-autocast-assets"><strong>Med Auto Cast Assets</strong></a> (Medical Papercut Asset Library)
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-skills"><strong>OPL Skills</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/photo-steward"><strong>Photo Steward</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/rednote-steward"><strong>RedNote Steward</strong></a> (Local Publishing Queue)</sub>
 </p>
@@ -275,7 +273,7 @@
 ## Start Here
 
 <p align="center"><strong>Launch in the Cloud or install One Person Lab App locally.</strong></p>
-<p align="center">One account and workbench uniting OPL Cloud workspaces, multi-model Gateway, Software Center (21 verified packages), professional Foundry Agents, and OPL Fleet Bridge.</p>
+<p align="center">One account and workbench uniting OPL Cloud workspaces, multi-model Gateway, Software Center, professional Foundry Agents, and OPL Fleet Bridge.</p>
 
 <pre align="center"><code>brew install --cask gaofeng21cn/one-person-lab/one-person-lab</code></pre>
 
