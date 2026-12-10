@@ -1,8 +1,22 @@
 <h1 align="center">Feng GAO</h1>
 
-<p align="center"><strong>Professor of Medical AI · Builder of One Person Lab</strong></p>
+<p align="center"><strong>Professor of Medical AI &nbsp;·&nbsp; Principal Architect of One Person Lab</strong></p>
 <p align="center">
   <sub>Principal Investigator, <a href="https://fenggaolab.org">FengGao Lab</a> @ The Sixth Affiliated Hospital, Sun Yat-sen University &nbsp;·&nbsp; Closed-Loop Medical Intelligence</sub>
+</p>
+
+<p align="center">
+  Advancing closed-loop medical intelligence—<em>understanding patients, understanding disease, and taking action</em>—while building the governed agent infrastructure that turns clinical, scientific, and professional knowledge work into recoverable, human-auditable deliverables across repositories and machines.
+</p>
+
+<p align="center">
+  <a href="https://fenggaolab.org"><img src="assets/fontawesome/globe.svg" alt="" width="14" height="14" /> <strong>FengGao Lab</strong> (Academic Site)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://medopl.com"><img src="assets/fontawesome/desktop.svg" alt="" width="14" height="14" /> <strong>MedOPL Platform</strong> (Cloud &amp; Downloads)</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/"><img src="assets/fontawesome/book-open.svg" alt="" width="14" height="14" /> <strong>OPL Whitepapers</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-catalog"><img src="assets/fontawesome/diagram-project.svg" alt="" width="14" height="14" /> <strong>Software Catalog</strong> (21 Packages)</a>
 </p>
 
 <p align="center">
@@ -262,6 +276,17 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>Edge Delivery &amp; Release Governance:
+  <a href="https://github.com/gaofeng21cn/opl-release"><strong>OPL Release</strong></a> (Channel &amp; Promotion Control Plane)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-catalog"><strong>OPL Catalog</strong></a> (Signed Package &amp; SLSA Index)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/opl-mirror"><strong>OPL Mirror</strong></a> (Zero-Dependency Edge Distribution Gateway)
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gaofeng21cn/repo-steward"><strong>Repo Steward</strong></a> (Deterministic Multi-Repo Patrol)</sub>
+</p>
 
 ## Start Here
 
