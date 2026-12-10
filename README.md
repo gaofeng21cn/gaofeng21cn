@@ -197,9 +197,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/med-autocast-assets"><strong>Med Auto Cast Assets</strong></a> (Medical Papercut Asset Library)
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-skills"><strong>OPL Skills</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/rednote-steward"><strong>RedNote Steward</strong></a> (Local Publishing Queue)</sub>
+  <a href="https://github.com/gaofeng21cn/opl-skills"><strong>OPL Skills</strong></a></sub>
 </p>
 
 ## Multi-Machine Fleet &amp; Edge Infrastructure
