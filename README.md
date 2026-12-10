@@ -14,6 +14,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://medopl.com"><img src="assets/fontawesome/desktop.svg" alt="" width="14" height="14" /> <strong>MedOPL Platform</strong> (Cloud &amp; Downloads)</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/macos-app-install/macos-app-install.html"><img src="assets/fontawesome/person-chalkboard.svg" alt="" width="14" height="14" /> <strong>Visual Tutorials</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/"><img src="assets/fontawesome/book-open.svg" alt="" width="14" height="14" /> <strong>OPL Whitepapers</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/gaofeng21cn/opl-catalog"><img src="assets/fontawesome/diagram-project.svg" alt="" width="14" height="14" /> <strong>Software Catalog</strong></a>
@@ -45,7 +47,7 @@
       </a>
       &nbsp;&nbsp;<strong>One Person Lab App</strong><br/>
       &nbsp;&nbsp;<a href="https://github.com/gaofeng21cn/one-person-lab-app"><code>one-person-lab-app</code></a><br clear="left"/>
-      Local-first AI workbench across macOS, Windows, Linux, and Docker WebUI, integrating native Codex and Antigravity execution, dynamic Software Center packages, and OPL Fleet Bridge.
+      Local-first AI workbench across macOS, Windows, Linux, Android, and Docker WebUI, integrating native Codex and Antigravity execution, dynamic Software Center packages, and OPL Fleet Bridge.
     </td>
     <td width="50%" valign="top" align="left">
       <a href="https://github.com/gaofeng21cn/one-person-lab">
@@ -268,24 +270,37 @@
   <a href="https://github.com/gaofeng21cn/repo-steward"><strong>Repo Steward</strong></a> (Deterministic Multi-Repo Patrol)</sub>
 </p>
 
-## Start Here
+## Start Here &amp; Visual Tutorials
 
-<p align="center"><strong>Launch in the Cloud or install One Person Lab App locally.</strong></p>
-<p align="center">One account and workbench uniting OPL Cloud workspaces, multi-model Gateway, Software Center, professional Foundry Agents, and OPL Fleet Bridge.</p>
+<p align="center"><strong>Three minutes from zero setup to your first clinical, scientific, or presentation deliverable.</strong></p>
 
-<pre align="center"><code>brew install --cask gaofeng21cn/one-person-lab/one-person-lab</code></pre>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <img src="assets/fontawesome/globe.svg" alt="" width="15" height="15" />&nbsp;<strong>1. Cloud &amp; Mobile Companion (Zero Install)</strong><br/>
+      Open an online workspace directly in <a href="https://cloud.medopl.com"><strong>OPL Cloud</strong></a> with unified <a href="https://gateway.medopl.com"><strong>OPL Gateway</strong></a> model access, or monitor and steer running tasks anywhere through E2EE <a href="https://link.medopl.com"><strong>OPL Link</strong></a> across Web, iOS, and Android.
+    </td>
+    <td width="50%" valign="top" align="left">
+      <img src="assets/fontawesome/desktop.svg" alt="" width="15" height="15" />&nbsp;<strong>2. Five-Platform Local Workbench</strong><br/>
+      Get edge-accelerated installers at <a href="https://medopl.com/#clients"><strong>MedOPL Downloads</strong></a> or <a href="https://github.com/gaofeng21cn/one-person-lab-app/releases/latest"><strong>GitHub Releases</strong></a> across <strong>macOS</strong> (Full/Standard DMG &amp; Homebrew), <strong>Windows 11</strong> (EXE + WSL2 base), <strong>Linux</strong> (DEB / AppImage), <strong>Android 12+</strong> (ARM64 APK), and <strong>Docker WebUI</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <img src="assets/fontawesome/person-chalkboard.svg" alt="" width="15" height="15" />&nbsp;<strong>3. Illustrated Step-by-Step Tutorials &amp; Decks</strong><br/>
+      • <strong>macOS:</strong> <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/macos-app-install/macos-app-install.html">Illustrated Guide</a> · <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/macos-app-install/macos-app-install-detailed-guide.pdf">PDF</a> · <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/macos-app-install/macos-app-install-slides.pptx">16:9 Training PPTX</a><br/>
+      • <strong>Windows 11:</strong> <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/windows-app-install/windows-app-install.html">Illustrated Guide</a> · <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/windows-app-install/windows-app-install-detailed-guide.pdf">PDF</a><br/>
+      • <strong>Docker WebUI:</strong> <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/docker-webui-install/docker-webui-install.html">Illustrated Guide</a> · <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/docker-webui-install/docker-webui-install-detailed-guide.pdf">PDF</a><br/>
+      • <strong>All Platforms:</strong> <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.md">Install Matrix (EN)</a> · <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.zh-CN.md">中文全平台安装指南</a>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <img src="assets/fontawesome/robot.svg" alt="" width="15" height="15" />&nbsp;<strong>4. Switch Specialist Agents &amp; Bootstrap</strong><br/>
+      Install capabilities in <strong>Software Center</strong> and switch from Daily Work to <code>Med Auto Science</code>, <code>Med Auto Practice</code>, <code>Med Auto Grant</code>, <code>Med Auto Cast</code>, <code>OPL SlideForge</code>, or <code>OPL BookForge</code>. Setting up a developer machine with Codex? Use the <a href="https://github.com/gaofeng21cn/one-person-lab/blob/main/docs/references/current-support/opl-new-machine-codex-bootstrap.md"><strong>New-Machine Agent Bootstrap</strong></a>.
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://medopl.com"><strong>MedOPL Portal &amp; Mirror Downloads</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/one-person-lab-app/releases/latest"><strong>GitHub Releases</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.md">Installation Guide</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/one-person-lab-app/blob/main/docs/delivery/install/README.zh-CN.md">中文安装指南</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-catalog">Software Catalog</a>
-</p>
+<pre align="center"><code>brew install --cask gaofeng21cn/one-person-lab/one-person-lab &amp;&amp; open -a "One Person Lab"</code></pre>
 
 ## Links
 
@@ -293,6 +308,8 @@
   Academic Lab: <a href="https://fenggaolab.org"><img src="assets/fontawesome/globe.svg" alt="" width="14" height="14" /> fenggaolab.org</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   Product &amp; Cloud: <a href="https://medopl.com"><img src="assets/fontawesome/desktop.svg" alt="" width="14" height="14" /> medopl.com</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  Tutorials: <a href="https://gaofeng21cn.github.io/one-person-lab-app/latest/macos-app-install/macos-app-install.html"><img src="assets/fontawesome/person-chalkboard.svg" alt="" width="14" height="14" /> Illustrated Guides</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   Whitepapers: <a href="https://gaofeng21cn.github.io/one-person-lab/latest/whitepapers/"><img src="assets/fontawesome/book-open.svg" alt="" width="14" height="14" /> OPL Whitepapers</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
