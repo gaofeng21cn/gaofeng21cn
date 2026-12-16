@@ -249,12 +249,12 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/icons/opl-status-dark.webp" />
           <source media="(prefers-color-scheme: light)" srcset="assets/icons/opl-status.webp" />
-          <img src="assets/icons/opl-status.webp" alt="OPL Status · Availability &amp; FinOps" width="44" height="44" align="left" decoding="async" />
+          <img src="assets/icons/opl-status.webp" alt="OPL Status &amp; Ops Portal · Observability &amp; FinOps" width="44" height="44" align="left" decoding="async" />
         </picture>
       </a>
-      &nbsp;&nbsp;<strong>OPL Status · Availability &amp; FinOps</strong><br/>
-      &nbsp;&nbsp;<a href="https://github.com/gaofeng21cn/opl-status"><code>opl-status</code></a><br clear="left"/>
-      Three-axis decoupled status, multi-cloud FinOps billing, and HPKE end-to-end encrypted alerting across Cloudflare Workers + D1 and Cloud Run failover.
+      &nbsp;&nbsp;<strong>OPL Status &amp; Ops Portal · Observability</strong><br/>
+      &nbsp;&nbsp;<a href="https://github.com/gaofeng21cn/opl-status"><code>opl-status</code></a> · <a href="https://github.com/gaofeng21cn/opl-ops-portal"><code>opl-ops-portal</code></a><br clear="left"/>
+      Homologous Outside-In cloud status, FinOps &amp; HPKE alerting plus Inside-Out zero-dependency datacenter 42U rack, Prometheus &amp; HPC compute workbench.
     </td>
   </tr>
 </table>
