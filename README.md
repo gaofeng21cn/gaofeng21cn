@@ -199,7 +199,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/gaofeng21cn/med-autocast-assets"><strong>Med Auto Cast Assets</strong></a> (Medical Papercut Asset Library)
   &nbsp;·&nbsp;
-  <a href="https://github.com/gaofeng21cn/opl-skills"><strong>OPL Skills</strong></a></sub>
+  <a href="https://github.com/gaofeng21cn/opl-persona"><strong>OPL Persona</strong></a> (Collaboration Memory &amp; Mail Context)</sub>
 </p>
 
 ## Multi-Machine Fleet &amp; Edge Infrastructure
